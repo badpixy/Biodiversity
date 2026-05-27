@@ -39,6 +39,12 @@ namespace biodiversity
             api.RegisterBlockEntityBehaviorClass(modID + ".HerbPlant", typeof(BEBehaviorHerbPlant));
             api.RegisterBlockEntityBehaviorClass(modID + ".HerbPlantMesh", typeof(BEBehaviorHerbPlantMesh));
             api.RegisterBlockBehaviorClass(modID + ".herbplant", typeof(BlockBehaviorHerbPlant));
+
+            // Multi-harvest crops
+            api.RegisterBlockClass(modID + ".BlockMultiHarvestCrop", typeof(BlockMultiHarvestCrop));
+            api.RegisterBlockEntityClass(modID + ".BEMultiHarvestCrop", typeof(BlockEntityMultiHarvestCrop));
+            api.RegisterBlockEntityBehaviorClass(modID + ".BEBMultiHarvestFarmland", typeof(BlockEntityBehaviorMultiHarvestFarmland));
+            api.RegisterBlockBehaviorClass(modID + ".BBCropHarvestable", typeof(BlockBehaviorCropHarvestable));
         }
         override public void StartClientSide(ICoreClientAPI api)
         {

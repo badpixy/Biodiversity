@@ -1,0 +1,8 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/entityBehaviors",
+    "value": [ { "name": "biodiversity.BEBMultiHarvestFarmland"} ],
+    "file": "game:blocktypes/soil/farmland.json"
+  }
+]

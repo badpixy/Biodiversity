@@ -1,7 +1,38 @@
 {
 	"code": "crop",
-	"class": "BlockCrop",
+	"class": "biodiversity.BlockMultiHarvestCrop", // new class
+	"entityClass": "biodiversity.BEMultiHarvestCrop", // new behavior
 	"behaviors": [ { "name": "Unstable" } ],
+	"behaviorsByType": {
+		"*-6": [
+			{
+				"name": "biodiversity.BBCropHarvestable",
+				"properties": {
+					"harvestTime": 0.6,
+					// codes for the items obtained when harvesting the plant every time except the last
+					// must match the codes in the dropsByType object below, but not all of the drops need to be here
+					// the drop amounts, variation, etc will be the same as in dropsByType
+					// here we exclude the seeds during harvests. the last harvest that breaks the block will always drop whatever is defined in dropsByType, so seeds will be included then.
+					// do not include domain in the code // TODO this means cross-mod drops have undefined behavior (probably just won't work) but it's fine for now
+					"itemCodes": ["vegetable-tomato"],
+					// stage to go back to after harvest
+					"resetGrowthStage": "5"
+				}
+			},
+			{ "name": "Unstable" } // Unstable needs to be here too, or it won't be attached to these stages
+		],
+		"*-7": [
+			{
+				"name": "biodiversity.BBCropHarvestable",
+				"properties": {
+					"harvestTime": 0.6,
+					"itemCodes": ["vegetable-tomato"],
+					"resetGrowthStage": "5"
+				}
+			},
+			{ "name": "Unstable" }
+		]
+	},
 	"variantgroups": [
 		{
 			"code": "type",
@@ -44,7 +75,9 @@
 		"tickGrowthProbability": 0.05,
 		"handbook": {
 			"include": true
-		}
+		},
+		// max number of harvests. you can harvest this many times and then the crop will break.
+		"maxHarvests": 3
 	},
 	"sideopaque": {
 		"all": false
