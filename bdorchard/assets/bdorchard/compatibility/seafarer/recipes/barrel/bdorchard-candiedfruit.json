@@ -1,0 +1,20 @@
+[
+  {
+    "code": "candiedfruit",
+    "sealHours": 336,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "seafarer:syrupportion",
+        "litres": 1,
+        "consumeLitres": 1
+      },
+      { "type": "item", "code": "bdorchard:fruit-*", "name": "fruit", "quantity": 4, "allowedVariants": ["apricot", "engkala", "fig", "grapefruit", "lemon", "lime", "nectarine", "sandpear"]}
+    ],
+    "output": {
+      "type": "item",
+      "code": "seafarer:candiedfruit-{fruit}",
+      "stackSize": 4
+    }
+  }
+]

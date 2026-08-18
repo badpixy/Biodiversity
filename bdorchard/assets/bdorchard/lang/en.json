@@ -215,5 +215,16 @@
   "pie-single-bdorchard:fruit-sandpear-raw": "Sandpear pie (raw)",
   "pie-single-bdorchard:fruit-sandpear-partbaked": "Sandpear pie (part-baked)",
   "pie-single-bdorchard:fruit-sandpear-perfect": "Sandpear pie",
-  "pie-single-bdorchard:fruit-sandpear-charred": "Sandpear pie (charred)"
+  "pie-single-bdorchard:fruit-sandpear-charred": "Sandpear pie (charred)",
+
+  //Seafarer
+
+  "seafarer:item-candiedfruit-apricot": "Candied apricot",
+  "seafarer:item-candiedfruit-engkala": "Candied engkala",
+  "seafarer:item-candiedfruit-fig": "Candied fig",
+  "seafarer:item-candiedfruit-grapefruit": "Candied grapefruit",
+  "seafarer:item-candiedfruit-lemon": "Candied lemon",
+  "seafarer:item-candiedfruit-lime": "Candied lime",
+  "seafarer:item-candiedfruit-nectarine": "Candied nectarine",
+  "seafarer:item-candiedfruit-sandpear": "Candied sandpear"
 }

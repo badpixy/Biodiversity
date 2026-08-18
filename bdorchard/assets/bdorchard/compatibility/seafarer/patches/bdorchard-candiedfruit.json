@@ -1,0 +1,88 @@
+[
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/variantgroups/0/loadFromPropertiesCombine",
+        "op": "addmerge",
+        "value": ["bdorchard:block/fruit"]
+    },
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/skipVariants",
+        "op": "addmerge",
+        "value": ["*-avocado"]
+    },
+
+    // shapes
+
+    // move seafarer's vanilla shapes out of the way
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/shapeByType/*",
+        "op": "move",
+        "path": "/shapeTmp"
+    },
+    // add bd orchard fruits
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/shapeByType",
+        "op": "addmerge",
+        "value": {
+            "@*-(apricot|engkala|fig|grapefruit|lemon|lime|nectarine|sandpear)": { "base": "bdorchard:item/food/fruit/{fruit}" }
+        }
+    },
+    // move back
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/shapeTmp",
+        "op": "move",
+        "path": "/shapeByType/*"
+    },
+
+    // textures
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/textureByType/*",
+        "op": "move",
+        "path": "/textureTmp"
+    },
+    {
+        "dependsOn": [{"modid": "bdorchard"}],
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/textureByType",
+        "op": "addmerge",
+        "value": {
+            "@*-(apricot|engkala|fig|grapefruit|lemon|lime|nectarine|sandpear)": { "base": "bdorchard:item/food/fruit/{fruit}" }
+        }
+    },
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/textureTmp",
+        "op": "move",
+        "path": "/textureByType/*"
+    },
+
+    // pie properties
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/attributes/inPiePropertiesByType/*",
+        "op": "move",
+        "path": "/pieTmp"
+    },
+    {
+        "dependsOn": [{"modid": "bdorchard"}],
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/attributes/inPiePropertiesByType",
+        "op": "addmerge",
+        "value": {
+            "@*-(apricot|engkala|fig|grapefruit|lemon|lime|nectarine|sandpear)": { "texture": "bdorchard:block/food/pie/fill-{fruit}", "partType": "Filling" }
+        }
+    },
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/pieTmp",
+        "op": "move",
+        "path": "/attributes/inPiePropertiesByType/*"
+    }
+]
+
+

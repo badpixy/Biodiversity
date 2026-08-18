@@ -232,5 +232,11 @@
   "block-butternutsquash-vine-*": "Growing butternut squash vine",
   "block-butternutsquash-vine-3-normal": "Mature butternut squash vine",
   "block-butternutsquash-vine-3-blooming": "Blooming butternut squash vine",
-  "block-butternutsquash-vine-4-withered": "Withered butternut squash vine"
+  "block-butternutsquash-vine-4-withered": "Withered butternut squash vine",
+
+  //Seafarer
+  "seafarer:item-candiedfruit-watermelon": "Candied watermelon",
+  "seafarer:item-candiedfruit-cantaloupe": "Candied cantaloupe",
+  "seafarer:item-candiedfruit-honeydewmelon": "Candied honeydew melon",
+  "seafarer:item-candiedfruit-mirzamelon": "Candied mirza melon",
 }

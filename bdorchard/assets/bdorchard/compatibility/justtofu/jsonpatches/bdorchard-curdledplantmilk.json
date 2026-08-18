@@ -1,0 +1,44 @@
+[
+	{
+		"file": "justtofu:recipes/cooking/curdledplantmilk",
+		"path": "/-/ingredients/code=liquidcurdlingagent/validStacks",
+		"op": "addmerge",
+		"value": [
+			{
+				"type": "item",
+				"code": "bdorchard:juiceportion-grapefruit"
+			},
+			{
+				"type": "item",
+				"code": "bdorchard:juiceportion-lemon"
+			},
+			{
+				"type": "item",
+				"code": "bdorchard:juiceportion-lime"
+			}
+		]
+	},
+	{
+		"file": "justtofu:recipes/cooking/curdledplantmilk",
+		"path": "/-/ingredients/code=solidcurdlingagent/validStacks",
+		"op": "addmerge",
+		"value": [
+			{
+				"type": "item",
+				"code": "bdorchard:pickledcitrus-*"
+			},
+			{
+				"type": "item",
+				"code": "bdorchard:fruit-grapefruit"
+			},
+			{
+				"type": "item",
+				"code": "bdorchard:fruit-lemon"
+			},
+			{
+				"type": "item",
+				"code": "bdorchard:fruit-lime"
+			}
+		]
+	}
+]

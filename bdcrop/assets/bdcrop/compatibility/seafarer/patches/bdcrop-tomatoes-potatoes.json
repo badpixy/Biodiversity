@@ -1,0 +1,199 @@
+[
+	// remove crop block
+	{
+		"file": "bdcrop:blocktypes/plant/crop/potato",
+		"path": "/enabled",
+		"op": "add",
+		"value": false
+	},
+	
+	// this file is only for potatoes
+	{
+		"file": "bdcrop:itemtypes/food/game-vegetable",
+		"path": "/enabled",
+		"op": "add",
+		"value": false
+	},
+
+	// use seafarer for cider and seed recipes
+	{
+		"file": "bdcrop:recipes/barrel/cider",
+		"path": "/1/ingredients/1/code",
+		"op": "replace",
+		"value": "seafarer:potato"
+	},
+	{
+		"file": "bdcrop:recipes/grid/potatoseeds",
+		"path": "/0/ingredients/P/code",
+		"op": "replace",
+		"value": "seafarer:potato"
+	},
+	{
+		"file": "bdcrop:recipes/grid/potatoseeds",
+		"path": "/0/output/code",
+		"op": "replace",
+		"value": "seafarer:seeds-potato"
+	},
+
+	// remove from wild spawns
+	{
+		"file": "bdcrop:worldgen/blockpatches/crop",
+		"path": "/0",
+		"op": "remove"
+	},
+
+	// remove from world properties
+	
+	{
+		"file": "bdcrop:worldproperties/block/crop",
+		"path": "/variants/1",
+		"op": "remove"
+	},
+	
+	
+	// now remove seafarer tomatoes
+	
+	// remove plant blocks
+	{
+		"file": "seafarer:blocktypes/plant/tomatobush",
+		"path": "/enabled",
+		"op": "add",
+		"value": false
+	},
+	
+	{
+		"file": "seafarer:blocktypes/plant/tomatobushcutting",
+		"path": "/enabled",
+		"op": "add",
+		"value": false
+	},
+	
+	// trader wants bdcrop tomatoes
+	{
+		"file": "seafarer:entities/humanoid/trader-jones",
+		"path": "/attributes/tradeProps/buying/list/4/code",
+		"op": "replace",
+		"value": "bdcrop:vegetable-tomato"
+	},
+	
+	// remove actual item
+	{
+		"file": "seafarer:itemtypes/food/tomato",
+		"path": "/enabled",
+		"op": "add",
+		"value": false
+	},
+	
+	// remove from cooking recipes
+	{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/1/enabled",
+		"op": "add",
+		"value": false
+	},
+	{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/2/enabled",
+		"op": "add",
+		"value": false
+	},
+	{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/3/enabled",
+		"op": "add",
+		"value": false
+	},{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/31/enabled",
+		"op": "add",
+		"value": false
+	},{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/32/enabled",
+		"op": "add",
+		"value": false
+	},{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/33/enabled",
+		"op": "add",
+		"value": false
+	},{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/34/enabled",
+		"op": "add",
+		"value": false
+	},
+	{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/71/enabled",
+		"op": "add",
+		"value": false
+	},
+	{
+		"file": "seafarer:patches/cooking-coconut",
+		"path": "/72/enabled",
+		"op": "add",
+		"value": false
+	},
+
+	// let bdcrop tomato dry
+	{
+		"file": "bdcrop:itemtypes/food/vegetable",
+		"path": "/transitionablePropsByType/@*-(tomato)",
+		"op": "addmerge",
+		"value": [
+			{
+				"type": "Dry",
+				"freshHours": { "avg": 0 },
+				"transitionHours": { "avg": 48 },
+				"transitionedStack": {
+					"type": "item",
+					"code": "seafarer:driedtomato"
+				},
+				"transitionRatio": 1
+			}
+		]
+	},
+	
+	// needed for drying?
+	{
+		"file": "bdcrop:itemtypes/food/vegetable",
+		"path": "/attributes/shelvable",
+		"op": "add",
+		"value": true
+	},
+	{
+		"file": "bdcrop:itemtypes/food/vegetable",
+		"path": "/attributes/displaycaseable",
+		"op": "add",
+		"value": true
+	},
+	{
+		"file": "bdcrop:itemtypes/food/vegetable",
+		"path": "/attributes/onDryingFrameProps",
+		"op": "add",
+		"value": {
+			"onDryingFrameProps": {
+			  "translation": { "x": -0.1, "y": -0.37, "z": 0 },
+			  "rotation": { "x": 0, "y": 0, "z": 90 },
+			  "origin": { "x": 0.5, "y": 0.5, "z": 0.5 },
+			  "scale": 0.4
+			}
+		}
+	},
+
+	// sear into dried tomato
+	{
+		"file": "seafarer:recipes/ongriddle/searedtomato",
+		"path": "/ingredients/0/code",
+		"op": "replace",
+		"value": "bdcrop:vegetable-tomato"
+	},
+	
+	// prevent seafarer tomatoes from spawning in world
+	{
+		"file": "seafarer:worldgen/blockpatches/crops",
+		"path": "/1",
+		"op": "remove"
+	}
+]

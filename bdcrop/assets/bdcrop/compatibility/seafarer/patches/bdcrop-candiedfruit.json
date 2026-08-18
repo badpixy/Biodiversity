@@ -1,0 +1,83 @@
+[
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/variantgroups/0/loadFromPropertiesCombine",
+        "op": "addmerge",
+        "value": ["bdcrop:item/food/fruit"]
+    },
+
+    // shapes
+
+    // move seafarer's vanilla shapes out of the way
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/shapeByType/*",
+        "op": "move",
+        "path": "/shapeTmp"
+    },
+
+    // add bd fruits
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/shapeByType",
+        "op": "addmerge",
+        "value": {
+            "@*-(cantaloupe|honeydewmelon|watermelon)": { "base": "bdcrop:item/fruit/melonslice" },
+		    "*-mirzamelon": { "base": "bdcrop:item/fruit/mirzamelonslice" },
+        }
+    },
+
+    // move back
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/shapeTmp",
+        "op": "move",
+        "path": "/shapeByType/*"
+    },
+
+    // textures
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/textureByType/*",
+        "op": "move",
+        "path": "/textureTmp"
+    },
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/textureByType",
+        "op": "addmerge",
+        "value": {
+            "@*-(cantaloupe|honeydewmelon|mirzamelon|watermelon)": { "base": "bdcrop:item/food/fruit/{fruit}" },
+        }
+    },
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/textureTmp",
+        "op": "move",
+        "path": "/textureByType/*"
+    },
+
+    // pie properties
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/attributes/inPiePropertiesByType/*",
+        "op": "move",
+        "path": "/pieTmp"
+    },
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "path": "/attributes/inPiePropertiesByType",
+        "op": "addmerge",
+        "value": {
+            "@*-(cantaloupe|honeydewmelon|mirzamelon|watermelon)": { "texture": "bdcrop:block/food/pie/fill-{fruit}", "partType": "Filling" },
+        }
+    },
+    {
+        "file": "seafarer:itemtypes/food/candiedfruit",
+        "frompath": "/pieTmp",
+        "op": "move",
+        "path": "/attributes/inPiePropertiesByType/*"
+    }
+]
+
+

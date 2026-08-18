@@ -1,0 +1,28 @@
+[
+  {
+    "ingredientPattern": "BK,LS,P_",
+    "ingredients": {
+      "B": { "type": "item", "code": "game:metalbit-*", "quantity": 1 },
+      "L": { "type": "item", "code": "game:leather-normal-plain", "quantity": 1 },
+      "P": { "type": "item", "code": "bdtree:plank-*", "quantity": 1 },
+      "K": { "type": "item", "code": "game:knife-*", "isTool": true, "toolDurabilityCost": 10 },
+      "S": { "type": "item", "code": "game:saw-*", "isTool": true, "toolDurabilityCost": 10 }
+    },
+    "width": 2,
+    "height": 3,
+    "output": { "type": "item", "code": "ithaniaexpandedfishing:fishtag", "quantity": 6 }
+  },
+  {
+    "ingredientPattern": "BK,LS,P_",
+    "ingredients": {
+      "B": { "type": "item", "code": "game:metalbit-*", "quantity": 1 },
+      "L": { "type": "item", "code": "game:leather-normal-plain", "quantity": 1 },
+      "P": { "type": "item", "code": "bdtree:plank-*", "quantity": 1 },
+      "K": { "type": "item", "code": "ithaniaexpandedfishing:filletknife-*", "isTool": true, "toolDurabilityCost": 10 },
+      "S": { "type": "item", "code": "game:saw-*", "isTool": true, "toolDurabilityCost": 10 }
+    },
+    "width": 2,
+    "height": 3,
+    "output": { "type": "item", "code": "ithaniaexpandedfishing:fishtag", "quantity": 6 }
+  }
+]

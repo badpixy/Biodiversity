@@ -1,0 +1,13 @@
+[
+	{
+	"ingredientPattern": "RRR,SSS,PPP",
+	"ingredients": {
+		"R": { "type": "item", "code": "game:rope", "quantity": 8 },
+		"S": { "type": "item", "code": "game:stick", "quantity": 16 },
+		"P": { "type": "item", "tags": {"anyOf": ["resource-plank"]}, "quantity": 2}
+	},
+	"output": { "type": "block", "code": "ithaniaexpandedfishing:fishtrap-medium-north", "quantity": 1 },
+	"width": 3,
+	"height": 3
+	}
+]

@@ -1,0 +1,22 @@
+[
+	{
+		"ingredientPattern": "PPP",
+		"ingredients": {
+			"P": {
+				"type": "item",
+				"tags": {
+					"anyOf": [
+						"resource-plank"
+					]
+				}
+			}
+		},
+		"width": 3,
+		"height": 1,
+		"output": {
+			"type": "block",
+			"code": "seafarer:preptable-left-north",
+			"quantity": 1
+		}
+	}
+]

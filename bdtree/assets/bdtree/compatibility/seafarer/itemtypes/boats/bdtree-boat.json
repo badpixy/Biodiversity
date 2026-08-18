@@ -1,0 +1,20 @@
+{
+  "inheritFrom": "seafarer:itemtypes/boats/boat",
+  "variantgroups": [
+    { "code": "type", "states": ["logbarge"] },
+    {
+      "code": "material",
+      "loadFromProperties": "bdtree:block/wood"
+    }
+  ],
+  "shapeByType": {
+    "boat-logbarge-*": { "base": "seafarer:entity/nonliving/boat/boat-logbarge" }
+  },
+  "texturesByType": {
+    "*": {
+      "material": { "base": "game:block/wood/debarked/{material}" },
+      "wood": { "base": "game:block/wood/debarked/{material}" },
+      "planks": { "base": "bdtree:block/wood/planks/{material}*" }
+    }
+  }
+}

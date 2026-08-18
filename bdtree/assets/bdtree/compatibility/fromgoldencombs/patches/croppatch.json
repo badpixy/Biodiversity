@@ -1,0 +1,83 @@
+[
+	{
+		"dependsOn": [
+			{
+				"modid": "bdcrop"
+			}
+		],
+		"file": "bdcrop:blocktypes/plant/crop/alfalfa",
+		"path": "/behaviors/-",
+		"op": "addmerge",
+		"value": {
+			"name": "PushEventOnCropBroken",
+			"properties": {
+				"eventName": "cropbreak",
+				"validCropStages": [
+					7,
+					8
+				]
+			}
+		}
+	},
+	{
+		"dependsOn": [
+			{
+				"modid": "bdcrop"
+			}
+		],
+		"file": "bdcrop:blocktypes/plant/crop/leek",
+		"path": "/behaviors/-",
+		"op": "addmerge",
+		"value": {
+			"name": "PushEventOnCropBroken",
+			"properties": {
+				"eventName": "cropbreak",
+				"validCropStages": [
+					6,
+					7
+				]
+			}
+		}
+	},
+	{
+		"dependsOn": [
+			{
+				"modid": "bdcrop"
+			}
+		],
+		"file": "bdcrop:blocktypes/plant/crop/potato",
+		"path": "/behaviors/-",
+		"op": "addmerge",
+		"value": {
+			"name": "PushEventOnCropBroken",
+			"properties": {
+				"eventName": "cropbreak",
+				"validCropStages": [
+					5,
+					6,
+					7
+				]
+			}
+		}
+	},
+	{
+		"dependsOn": [
+			{
+				"modid": "bdcrop"
+			}
+		],
+		"file": "bdcrop:blocktypes/plant/crop/tomato",
+		"path": "/behaviors/-",
+		"op": "addmerge",
+		"value": {
+			"name": "PushEventOnCropBroken",
+			"properties": {
+				"eventName": "cropbreak",
+				"validCropStages": [
+					6,
+					7
+				]
+			}
+		}
+	}
+]

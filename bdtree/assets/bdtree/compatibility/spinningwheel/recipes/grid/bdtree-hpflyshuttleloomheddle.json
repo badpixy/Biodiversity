@@ -1,0 +1,18 @@
+{
+  "ingredientPattern": "_P_,_T_,_P_",
+  "ingredients": {
+    "P": {
+      "type": "item",
+      "code": "bdtree:plank-*",
+      "name": "wood"
+    },
+    "T": { "type": "item", "code": "game:flaxtwine", "quantity": 4 }
+  },
+  "width": 3,
+  "height": 3,
+  "output": {
+    "type": "item",
+    "code": "spinningwheel:hpflyshuttleloomheddle-{wood}",
+    "quantity": 1
+  }
+}

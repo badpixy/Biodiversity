@@ -1,0 +1,11 @@
+{
+  "ingredientPattern": "PNP,SPS,PPP",
+  "ingredients": {
+    "S": { "type": "item", "code": "game:stick", "quantity": 4 },
+    "N": { "type": "item", "code": "game:metalnailsandstrips-*", "quantity": 4 },
+    "P": { "type": "item", "code": "bdtree:plank-*", "name": "wood", "quantity": 4 }
+  },
+  "output": { "type": "block", "code": "ithaniaexpandedfishing:wormbin-{wood}-empty", "quantity": 1 },
+  "width": 3,
+  "height": 3
+}

@@ -1,0 +1,13 @@
+[
+	{
+		"file": "ithaniaexpandedfishing:blocktypes/wormbin",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": ["block/wood", "bdtree:block/wood"]
+	},
+	{
+		"file": "ithaniaexpandedfishing:blocktypes/wormbin",
+		"path": "/variantgroups/0/loadFromProperties",
+		"op": "remove"
+	}
+]

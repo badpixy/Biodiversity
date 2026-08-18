@@ -1,0 +1,96 @@
+[
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "add",
+		"value": ["bdtree:block/wood"]
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/textures",
+		"op": "move",
+		"path": "/txtTmp"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-birch-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-oak-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-maple-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-pine-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-acacia-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-kapok-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-baldcypress-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-larch-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-redwood-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-ebony-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/texturesByType/winch-walnut-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"frompath": "/txtTmp",
+		"op": "move", // don't need it anymore
+		"path": "/texturesByType/winch-purpleheart-*"
+	},
+	{
+		"file": "hydrateordiedrate:blocktypes/wood/winch",
+		"path": "/texturesByType/*",
+		"op": "add",
+		"value": {
+			"spindle":  { "base": "game:block/wood/debarked/{wood}" },
+			"plank": { "base": "bdtree:block/wood/planks/{wood}1" },
+			"rope": { "base": "game:entity/lore/erel/pristine/rope" }
+		}
+	}
+]

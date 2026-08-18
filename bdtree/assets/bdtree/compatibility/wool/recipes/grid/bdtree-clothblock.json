@@ -1,0 +1,15 @@
+[
+	{
+	"ingredientPattern": "KA ,SPS,SDS",
+	"ingredients": {
+		"P": { "type": "item", "code": "bdtree:plank-*" },
+		"S": { "type": "block", "code": "wool:wool-*", "name": "type", "skipVariants": [ "mordant" ] },
+		"D": { "type": "block", "code": "wool:wool-*", "quantity": 2, "name": "type", "skipVariants": [ "mordant" ] },
+		"K": { "type": "item", "code": "game:knife-generic-*", "isTool": true, "toolDurabilityCost": 6 },
+		"A": { "type": "item", "code": "wool:twine-wool-*", "name": "type", "skipVariants": [ "mordant" ] }
+	},
+	"width": 3,
+	"height": 3,
+	"output": { "type": "block", "code": "wool:clothblock-wool-{type}" }
+	}
+]

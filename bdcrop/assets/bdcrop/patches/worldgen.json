@@ -1,6 +1,8 @@
+// if seafarer, don't include potatoes
 [
   {
     "enabled": true,
+    "dependsOn": [{"modid": "seafarer"}],
     "op": "addmerge",
     "path": "/attributes/lootListByType/*-seed/-",
     "value": {
@@ -9,6 +11,21 @@
       "minQuantity": 5,
       "maxQuantity": 7,
       "codes": [ "bdcrop:seeds-butternutsquash", "bdcrop:seeds-naplessquash", "bdcrop:seeds-watermelon", "bdcrop:seeds-mirzamelon", "bdcrop:seeds-honeydewmelon", "bdcrop:seeds-cantaloupe", "bdcrop:seeds-leek", "bdcrop:seeds-potato", "bdcrop:seeds-tomato", "bdcrop:seeds-alfalfa" ]
+    },
+    "file": "game:blocktypes/clay/lootvessel.json",
+    "side": "Server"
+  },
+  {
+    "enabled": true,
+    "dependsOn": [{"modid": "seafarer", "invert": true}],
+    "op": "addmerge",
+    "path": "/attributes/lootListByType/*-seed/-",
+    "value": {
+      "type": "item",
+      "chance": 1,
+      "minQuantity": 5,
+      "maxQuantity": 7,
+      "codes": [ "bdcrop:seeds-butternutsquash", "bdcrop:seeds-naplessquash", "bdcrop:seeds-watermelon", "bdcrop:seeds-mirzamelon", "bdcrop:seeds-honeydewmelon", "bdcrop:seeds-cantaloupe", "bdcrop:seeds-leek", "bdcrop:seeds-potato", "bdcrop:seeds-tomato", "bdcrop:seeds-alfalfa", "bdcrop:seeds-potato"]
     },
     "file": "game:blocktypes/clay/lootvessel.json",
     "side": "Server"

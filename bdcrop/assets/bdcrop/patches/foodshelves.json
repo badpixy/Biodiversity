@@ -16,8 +16,16 @@
     "op": "addmerge",
     "path": "/GroupingCodes/standard",
     "value": [
-      "bdcrop:vegetable-potato",
       "bdcrop:vegetable-tomato"
+    ]
+  },
+  {
+    "dependsOn": [ { "modid": "foodshelves" }, {"modid": "seafarer", "invert": true } ],
+    "file": "foodshelves:config/restrictions/baskets/vegetablebasket.json",
+    "op": "addmerge",
+    "path": "/GroupingCodes/standard",
+    "value": [
+      "bdcrop:vegetable-potato"
     ]
   },
   // ===== Vegetable translations =====

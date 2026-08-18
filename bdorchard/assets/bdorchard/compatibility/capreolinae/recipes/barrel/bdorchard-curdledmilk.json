@@ -1,0 +1,38 @@
+[
+	{
+		code: "curdledmilkportion",
+		sealHours: 72,
+		ingredients: [
+			{ type: "item", code: "capreolinae:milkportion-*", "name": "animal", "allowedVariants": ["deer", "moose", "reindeer"], litres: 25 },
+			{ type: "item", code: "bdorchard:pickledcitrus-*", name: "pickledcitrus", quantity: 1 }
+		],
+		output: { type: "item", code: "capreolinae:curdledmilkportion-{animal}", litres: 25 }
+	},
+	{
+		code: "curdledmilkportion",
+		sealHours: 72,
+		ingredients: [
+			{ type: "item", code: "capreolinae:milkportion-*", "name": "animal", "allowedVariants": ["deer", "moose", "reindeer"], litres: 25 },
+			{ type: "item", code: "bdorchard:fruit-lime", name: "citrus", quantity: 1 }
+		],
+		output: { type: "item", code: "capreolinae:curdledmilkportion-{animal}", litres: 25 }
+	},
+	{
+		code: "curdledmilkportion",
+		sealHours: 72,
+		ingredients: [
+			{ type: "item", code: "capreolinae:milkportion-*", "name": "animal", "allowedVariants": ["deer", "moose", "reindeer"], litres: 25 },
+			{ type: "item", code: "bdorchard:fruit-lemon", name: "citrus", quantity: 1 }
+		],
+		output: { type: "item", code: "capreolinae:curdledmilkportion-{animal}", litres: 25 }
+	},
+	{
+		code: "curdledmilkportion",
+		sealHours: 72,
+		ingredients: [
+			{ type: "item", code: "capreolinae:milkportion-*", "name": "animal", "allowedVariants": ["deer", "moose", "reindeer"], litres: 25 },
+			{ type: "item", code: "bdorchard:fruit-grapefruit", name: "citrus", quantity: 1 }
+		],
+		output: { type: "item", code: "capreolinae:curdledmilkportion-{animal}", litres: 25 }
+	}
+]

@@ -1,0 +1,108 @@
+[
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/textures/wood/baseByType/*",
+		"op": "move",
+		"path": "/txtTmp"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-birch-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-oak-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-maple-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-pine-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-acacia-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-kapok-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-baldcypress-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-larch-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-redwood-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-ebony-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "copy",
+		"path": "/textures/wood/baseByType/*-walnut-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"frompath": "/txtTmp",
+		"op": "move", // don't need it anymore
+		"path": "/textures/wood/baseByType/*-purpleheart-*"
+	},
+	{
+		"file": "alchemy:blocktypes/herbrack",
+		"path": "/textures/wood/baseByType/*",
+		"op": "add",
+		"value": "bdtree:block/wood/planks/{wood}1"
+	},
+
+	// recipes
+	{
+		"file": "alchemy:recipes/grid/herbrack",
+		"frompath": "/0",
+		"op": "copy",
+		"path": "/-"
+	},
+	{
+		"file": "alchemy:recipes/grid/herbrack",
+		"path": "/-/ingredients/P/code",
+		"op": "replace",
+		"value": "bdtree:plank-*"
+	}
+]

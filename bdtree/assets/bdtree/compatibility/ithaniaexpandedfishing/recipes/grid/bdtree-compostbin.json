@@ -1,0 +1,10 @@
+{
+  "ingredientPattern": "NPN,P P,PPP",
+  "ingredients": {
+    "N": { "type": "item", "code": "game:metalnailsandstrips-*", "quantity": 4 },
+    "P": { "type": "item", "code": "bdtree:plank-*", "name": "wood", "quantity": 6 }
+  },
+  "output": { "type": "block", "code": "ithaniaexpandedfishing:compostbin-{wood}-north", "quantity": 1 },
+  "width": 3,
+  "height": 3
+}

@@ -1,0 +1,92 @@
+{
+  "inheritFrom": "seafarer:entities/nonliving/boat-logbarge",
+  "variantgroups": [
+    { "code": "type", "states": ["logbarge"] },
+    {
+      "code": "material",
+      "loadFromProperties": "bdtree:block/wood"
+    }
+  ],
+  "attributes": {
+    "deconstructible": true,
+    "deconstructDropsByType": {
+      "*": [
+        {
+          "type": "block",
+          "code": "bdtree:log-placed-{material}-ud",
+          "quantity": 20
+        },
+        { "type": "item", "code": "game:stick", "quantity": 24 },
+        { "type": "item", "code": "game:rope", "quantity": 6 }
+      ]
+    },
+    "shouldSwivelFromMotion": false,
+    "speedMultiplier": 0.9,
+    "swimmingOffsetY": 0.45,
+    "requiresPaddlingTool": true,
+    "rightClickPickup": true,
+    "mountAnimations": {
+      "idle": "sitflooridle",
+      "ready": "crudeOarReady",
+      "forwards": "crudeOarForward",
+      "backwards": "crudeOarBackward"
+    }
+  },
+  "client": {
+    "size": 1,
+    "renderer": "Shape",
+    "shapeByType": {
+      "*": { "base": "seafarer:entity/nonliving/boat/boat-logbarge" }
+    },
+    "animations": [
+      {
+        "code": "turnLeft",
+        "animation": "turnLeft",
+        "animationSpeed": 1,
+        "easeInSpeed": 2,
+        "easeOutSpeed": 2
+      },
+      {
+        "code": "turnRight",
+        "animation": "turnRight",
+        "animationSpeed": 1,
+        "easeInSpeed": 2,
+        "easeOutSpeed": 2
+      },
+      {
+        "code": "weathervane",
+        "animation": "weathervane",
+        "animationSpeed": 0,
+        "weight": 1,
+        "blendMode": "AddAverage"
+      }
+    ],
+    "texturesByType": {
+      "*": {
+        "material": { "base": "game:block/wood/debarked/{material}" },
+        "planks": { "base": "bdtree:block/wood/planks/{material}*" },
+        "wood": { "base": "game:block/wood/debarked/{material}" },
+        "cloth": { "base": "game:block/cloth/linen/normal1" },
+        "rope": { "base": "game:item/resource/rope" }
+      }
+    },
+    "behaviors": [
+      { "code": "repulseagents" },
+      { "code": "passivephysicsmultibox" },
+      { "code": "interpolateposition" },
+      { "code": "selectionboxes" },
+      { "code": "rideableaccessories" },
+      { "code": "creaturecarrier" }
+    ]
+  },
+  "server": {
+    "behaviors": [
+      { "code": "repulseagents" },
+      { "code": "passivephysicsmultibox" },
+      { "code": "selectionboxes" },
+      { "code": "rideableaccessories" },
+      { "code": "creaturecarrier" }
+    ]
+  },
+  "sounds": {}
+}

@@ -22,5 +22,19 @@
       ]
     },
     "file": "game:blocktypes/wood/woodtyped/suppportbeam.json"
+  },
+  
+  {
+    "op": "add",
+    "path": "/tagsbytype",
+    "value": {
+      "*-rotten": [],
+      "*-veryrotten": [],
+      "*-veryaged": [],
+      "*": [
+        "log"
+      ]
+    },
+    "file": "game:blocktypes/wood/woodtyped/log.json"
   }
 ]

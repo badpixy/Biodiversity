@@ -1,0 +1,14 @@
+[
+	{
+	  	"file": "bdcrop:itemtypes/food/vegetable",
+		"path": "/attributes/inBurritoProperties",
+		"op": "addmerge",
+	  	"value": { "partType": "Filling" }
+	},
+	{
+	  	"file": "bdcrop:itemtypes/food/game-vegetable",
+		"path": "/attributes/inBurritoProperties",
+		"op": "addmerge",
+	  	"value": { "partType": "Filling" }
+	}
+]

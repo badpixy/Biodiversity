@@ -1,0 +1,14 @@
+[
+  {
+    "file": "alchemy:recipes/grid/tool/mortarpestle",
+    "frompath": "/0",
+    "op": "copy",
+    "path": "/-"
+  },
+  {
+    "file": "alchemy:recipes/grid/tool/mortarpestle",
+    "path": "/-/ingredients/W/code",
+    "op": "replace",
+    "value": "bdtree:log-*"
+  }
+]

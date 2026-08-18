@@ -1,0 +1,843 @@
+[
+	// blocks
+	// fly shuttle loom
+	{
+		"file": "spinningwheel:blocktypes/flyshuttleloom",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "spinningwheel:blocktypes/flyshuttleloom",
+		"path": "/texturesByType",
+		"op": "addmerge",
+		"value": {
+			// for some reason i can't use regex here
+			// the spinning wheel also won't allow regex but the others are fine
+			// bug unique to blocks? idk
+			"*-ash-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-azobe-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-banyan-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-beech-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-bearnut-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-bluemahoe-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-catalpa-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-cedar-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-charred-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-dalbergia-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-douglasfir-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-elm-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-empresstree-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-eucalyptus-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-fir-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-ghostgum-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-ginkgo-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-guajacum-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-honeylocust-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-horsechestnut-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-rosewood-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-kauri-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-leadwood-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-linden-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-mahogany-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-mangrove-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-ohia-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-poplar-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-redcedar-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-sal-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-sapele-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-satinash-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-saxaul-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-spruce-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-spurgetree-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-sycamore-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-tamanu-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-tigerwood-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-tuja-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-umnini-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-willow-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-yew-*": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+		}
+	},
+	// spinning wheel
+	{
+		"file": "spinningwheel:blocktypes/spinningwheel",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "spinningwheel:blocktypes/spinningwheel",
+		"path": "/texturesByType",
+		"op": "addmerge",
+		"value": {
+			"*-ash-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-azobe-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-banyan-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-beech-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-bearnut-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-bluemahoe-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-catalpa-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-cedar-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-charred-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-dalbergia-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-douglasfir-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-elm-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-empresstree-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-eucalyptus-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-fir-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-ghostgum-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-ginkgo-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-guajacum-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-honeylocust-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-horsechestnut-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-rosewood-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-kauri-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-leadwood-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-linden-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-mahogany-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-mangrove-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-ohia-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-poplar-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-redcedar-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-sal-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-sapele-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-satinash-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-saxaul-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-spruce-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-spurgetree-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-sycamore-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-tamanu-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-tigerwood-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-tuja-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-umnini-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-willow-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+			"*-yew-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"1": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			},
+		}
+	},
+	// items
+	// fly shuttle loom frame
+	{
+		"file": "spinningwheel:itemtypes/flyshuttleloomframe",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "spinningwheel:itemtypes/flyshuttleloomframe",
+		"path": "/texturesByType",
+		"op": "addmerge",
+		"value": {
+			"@*-(ash|azobe|banyan|beech|bearnut|bluemahoe|catalpa|cedar|charred|dalbergia|douglasfir|elm|empresstree|eucalyptus|fir|ghostgum|ginkgo|guajacum|honeylocust|horsechestnut|rosewood|kauri|leadwood|linden|mahogany|mangrove|ohia|poplar|redcedar|sal|sapele|satinash|saxaul|spruce|spurgetree|sycamore|tamanu|tigerwood|tuja|umnini|willow|yew)": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			}
+		}
+	},
+	// fly shuttle loom beater
+	{
+		"file": "spinningwheel:itemtypes/flyshuttleloombeater",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "spinningwheel:itemtypes/flyshuttleloombeater",
+		"path": "/texturesByType",
+		"op": "addmerge",
+		"value": {
+			"@*-(ash|azobe|banyan|beech|bearnut|bluemahoe|catalpa|cedar|charred|dalbergia|douglasfir|elm|empresstree|eucalyptus|fir|ghostgum|ginkgo|guajacum|honeylocust|horsechestnut|rosewood|kauri|leadwood|linden|mahogany|mangrove|ohia|poplar|redcedar|sal|sapele|satinash|saxaul|spruce|spurgetree|sycamore|tamanu|tigerwood|tuja|umnini|willow|yew)": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			}
+		}
+	},
+	// fly shuttle loom heddle
+	{
+		"file": "spinningwheel:itemtypes/flyshuttleloomheddle",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "spinningwheel:itemtypes/flyshuttleloomheddle",
+		"path": "/texturesByType",
+		"op": "addmerge",
+		"value": {
+			"@*-(ash|azobe|banyan|beech|bearnut|bluemahoe|catalpa|cedar|charred|dalbergia|douglasfir|elm|empresstree|eucalyptus|fir|ghostgum|ginkgo|guajacum|honeylocust|horsechestnut|rosewood|kauri|leadwood|linden|mahogany|mangrove|ohia|poplar|redcedar|sal|sapele|satinash|saxaul|spruce|spurgetree|sycamore|tamanu|tigerwood|tuja|umnini|willow|yew)": {
+				"ebony": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			}
+		}
+	},
+	// mother of all
+	{
+		"file": "spinningwheel:itemtypes/moaitem",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "spinningwheel:itemtypes/moaitem",
+		"path": "/texturesByType",
+		"op": "addmerge",
+		"value": {
+			"@*-(ash|azobe|banyan|beech|bearnut|bluemahoe|catalpa|cedar|charred|dalbergia|douglasfir|elm|empresstree|eucalyptus|fir|ghostgum|ginkgo|guajacum|honeylocust|horsechestnut|rosewood|kauri|leadwood|linden|mahogany|mangrove|ohia|poplar|redcedar|sal|sapele|satinash|saxaul|spruce|spurgetree|sycamore|tamanu|tigerwood|tuja|umnini|willow|yew)": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "game:block/wood/crudechair/oak"
+				}
+			}
+		}
+	},
+	// spinning wheel frame
+	{
+		"file": "spinningwheel:itemtypes/spinningwheelframe",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "spinningwheel:itemtypes/spinningwheelframe",
+		"path": "/texturesByType",
+		"op": "addmerge",
+		"value": {
+			"@*-(ash|azobe|banyan|beech|bearnut|bluemahoe|catalpa|cedar|charred|dalbergia|douglasfir|elm|empresstree|eucalyptus|fir|ghostgum|ginkgo|guajacum|honeylocust|horsechestnut|rosewood|kauri|leadwood|linden|mahogany|mangrove|ohia|poplar|redcedar|sal|sapele|satinash|saxaul|spruce|spurgetree|sycamore|tamanu|tigerwood|tuja|umnini|willow|yew)": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				},
+				"oak2": {
+					"base": "bdtree:block/wood/treetrunk/{wood}"
+				}
+			}
+		}
+	},
+	// spinning wheel wheel item
+	{
+		"file": "spinningwheel:itemtypes/spinningwheelwheelitem",
+		"path": "/variantgroups/0/loadFromPropertiesCombine",
+		"op": "addmerge",
+		"value": [
+			"bdtree:block/wood"
+		]
+	},
+	{
+		"file": "spinningwheel:itemtypes/spinningwheelwheelitem",
+		"path": "/texturesByType",
+		"op": "addmerge",
+		"value": {
+			"@*-(ash|azobe|banyan|beech|bearnut|bluemahoe|catalpa|cedar|charred|dalbergia|douglasfir|elm|empresstree|eucalyptus|fir|ghostgum|ginkgo|guajacum|honeylocust|horsechestnut|rosewood|kauri|leadwood|linden|mahogany|mangrove|ohia|poplar|redcedar|sal|sapele|satinash|saxaul|spruce|spurgetree|sycamore|tamanu|tigerwood|tuja|umnini|willow|yew)-*": {
+				"oak": {
+					"base": "game:block/wood/debarked/{wood}"
+				}
+			}
+		}
+	}
+]

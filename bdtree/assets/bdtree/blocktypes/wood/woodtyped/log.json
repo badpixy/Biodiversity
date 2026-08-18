@@ -1,7 +1,7 @@
 {
   "inheritFrom": "game:blocktypes/wood/woodtyped/log",
   "code": "log",
-
+  "tags": [ "log" ],
   "variantgroups": [
     {
       "code": "type",
