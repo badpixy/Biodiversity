@@ -90,19 +90,5 @@
 		"path": "/textures/wood/baseByType/*",
 		"op": "add",
 		"value": "bdtree:block/wood/planks/{wood}1"
-	},
-
-	// recipes
-	{
-		"file": "alchemy:recipes/grid/herbrack",
-		"frompath": "/0",
-		"op": "copy",
-		"path": "/-"
-	},
-	{
-		"file": "alchemy:recipes/grid/herbrack",
-		"path": "/-/ingredients/P/code",
-		"op": "replace",
-		"value": "bdtree:plank-*"
 	}
 ]
